@@ -9,5 +9,5 @@ The aim of this repo is to detect smokers within videos frames without using act
  - Download Yolov5x weights from my releases : https://github.com/archiducarmel/SmokersDetection/releases/tag/smokers_detection
  - Copy the weights in the "weights" folder
  
- # Getting started
+ # Getting started - Launch command
  - Usage : python3 main.py
