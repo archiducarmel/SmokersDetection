@@ -5,6 +5,7 @@ from modules.smokers_detection.YoloV5_Pytorch.smokersDetector import loadYoloV5M
 
 from smokersdetection.inference import *
 
+# Define constants
 ARCHITECTURE_L1 ="YoloV5"
 FRAMEWORK_L1 ="Pytorch"
 tracker = None
@@ -21,6 +22,7 @@ image_width = cap.get(cv2.CAP_PROP_FRAME_WIDTH)
 
 model, half, image_size, device = loadYoloV5Model(weights= WEIGHTS_PATH, device='0', image_size=image_width)
 
+# Main loop
 while True:
     ret, frame = cap.read()
     frame_nb += 1
